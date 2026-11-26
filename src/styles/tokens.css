@@ -1,0 +1,56 @@
+:root {
+  --charcoal: #101114;
+  --surface-dark: #191c22;
+  --lime: #c5f467;
+  --white: #f5f5f5;
+  --gray: #858b98;
+
+  --bg: var(--charcoal);
+  --surface: var(--surface-dark);
+  --surface-2: #20242c;
+  --surface-3: #272c35;
+  --text: var(--white);
+  --text-soft: #aab0bc;
+  --muted: var(--gray);
+  --card: rgba(25, 28, 34, 0.82);
+  --glass: rgba(16, 17, 20, 0.72);
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.17);
+  --accent: var(--lime);
+  --accent-ink: var(--lime);
+  --accent-on: var(--charcoal);
+  --shadow: 0 28px 70px -34px rgba(0, 0, 0, 0.9);
+  --shadow-soft: 0 16px 40px -28px rgba(0, 0, 0, 0.8);
+  --glow: rgba(197, 244, 103, 0.14);
+  --grid-line: rgba(255, 255, 255, 0.035);
+  --code-bg: #14161b;
+  --radius-sm: 12px;
+  --radius: 20px;
+  --radius-lg: 28px;
+  --container: 1200px;
+  --font-display: 'Space Grotesk Variable', 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Inter Variable', Inter, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, monospace;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root:not(.dark) {
+  --bg: var(--white);
+  --surface: #ffffff;
+  --surface-2: #eceef2;
+  --surface-3: #e3e6eb;
+  --text: var(--charcoal);
+  --text-soft: #4b515d;
+  --muted: #6d7480;
+  --card: rgba(255, 255, 255, 0.86);
+  --glass: rgba(245, 245, 245, 0.78);
+  --border: rgba(16, 17, 20, 0.1);
+  --border-strong: rgba(16, 17, 20, 0.19);
+  --accent-ink: #4f7a0a;
+  --accent-on: var(--charcoal);
+  --shadow: 0 28px 70px -38px rgba(16, 17, 20, 0.28);
+  --shadow-soft: 0 16px 40px -30px rgba(16, 17, 20, 0.2);
+  --glow: rgba(154, 207, 47, 0.16);
+  --grid-line: rgba(16, 17, 20, 0.045);
+  --code-bg: #171a20;
+}

@@ -1,0 +1,143 @@
+@media (max-width: 1180px) {
+  .navbar__availability { display: none; }
+  .hero__visual { min-height: 470px; }
+  .hero__orbit { width: 400px; height: 400px; }
+  .hero__orbit--inner { width: 280px; height: 280px; }
+}
+
+@media (max-width: 1024px) {
+  .navbar__links { display: none; }
+  .navbar__menu { display: grid; }
+
+  .hero { min-height: auto; padding: 130px 0 60px; }
+  .hero__inner { grid-template-columns: 1fr; gap: 40px; }
+  .hero__visual { min-height: 480px; }
+  .hero__footer { margin-top: 40px; }
+
+  .about__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .about__bio, .about__journey, .about__education, .about__achievements, .about__cert, .about__quote { grid-column: span 1; }
+  .about__journey, .about__education { grid-column: span 1; }
+  .about__quote { grid-column: span 2; }
+
+  .skills__layout { grid-template-columns: 1fr; }
+  .skills__rail { position: static; grid-template-columns: repeat(4, 1fr); }
+  .skills__rail-btn { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .skills__rail-btn > svg:last-child { display: none; }
+  .skills__note { grid-column: 1 / -1; }
+
+  .github__top { grid-template-columns: 1fr; }
+  .github__bottom { grid-template-columns: 1fr; }
+  .github__side { grid-template-columns: 1fr 1fr; }
+
+  .experience__layout { grid-template-columns: 1fr; gap: 32px; }
+  .experience__aside { position: static; grid-template-columns: 1fr 1fr; }
+
+  .architecture__layout { grid-template-columns: 1fr; }
+  .architecture__tree-panel { border-right: 0; border-bottom: 1px solid var(--border); }
+
+  .contact__layout { grid-template-columns: 1fr; gap: 28px; }
+  .contact__info { grid-template-columns: 1fr 1fr; }
+  .contact__intro, .contact__secure { grid-column: 1 / -1; }
+
+  .case-study__facts { grid-template-columns: 1fr; gap: 16px; }
+}
+
+@media (max-width: 760px) {
+  .container { width: min(100% - 32px, var(--container)); }
+  .section { padding: 76px 0; }
+  .section-heading__title { font-size: clamp(2rem, 8vw, 2.8rem); }
+  .navbar { height: 66px; }
+  .navbar__command, .navbar__cta { display: none; }
+
+  .hero { padding: 112px 0 44px; }
+  .hero__title { font-size: clamp(3.3rem, 13vw, 5rem); }
+  .hero__statement { font-size: 0.98rem; }
+  .hero__visual { min-height: 400px; }
+  .hero__orbit { width: 320px; height: 320px; }
+  .hero__orbit--inner { width: 230px; height: 230px; }
+  .hero-card--main { width: min(100%, 400px); }
+  .hero-card__code { font-size: 0.66rem; padding: 18px 14px; }
+  .hero-card--stack { right: -8px; top: 2%; }
+  .hero-card--location { left: -8px; bottom: 4%; }
+  .hero-card--floating { padding: 9px 11px; }
+  .hero__footer { flex-direction: column; align-items: flex-start; gap: 24px; }
+  .hero__stats { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; width: 100%; }
+  .hero__outline { display: none; }
+
+  .bento, .about__grid { grid-template-columns: 1fr; }
+  .about__quote { grid-column: span 1; flex-direction: column; align-items: flex-start; }
+  .about__quote > span { margin-left: 0; }
+  .bento__card { padding: 24px; }
+
+  .skills__rail { grid-template-columns: 1fr 1fr; }
+  .skills__rail-btn { flex-direction: row; align-items: center; }
+  .skills__cards { grid-template-columns: 1fr 1fr; }
+
+  .projects__grid { grid-template-columns: 1fr; }
+  .projects__toolbar { align-items: flex-start; }
+  .projects__hint { display: none; }
+  .projects__more { flex-direction: column; align-items: flex-start; }
+
+  .github__side { grid-template-columns: 1fr; }
+  .github__contrib { padding: 18px; }
+  .contrib { overflow-x: auto; }
+  .contrib__grid { min-width: 420px; }
+  .contrib__months { min-width: 420px; }
+  .repo-row { grid-template-columns: 24px minmax(0, 1fr) 16px; }
+  .repo-row__lang, .repo-row__updated { display: none; }
+
+  .experience__aside { grid-template-columns: 1fr; }
+  .timeline { padding-left: 36px; }
+  .timeline__marker { left: -36px; }
+
+  .blog__featured-foot { flex-direction: column; align-items: flex-start; }
+  .blog__row { grid-template-columns: 28px 1fr 20px; padding: 18px; gap: 12px; }
+  .blog__toolbar { flex-direction: column; align-items: stretch; }
+  .blog__search { width: 100%; }
+
+  .contact__info { grid-template-columns: 1fr; }
+  .contact__intro, .contact__secure { grid-column: span 1; }
+  .field-row { grid-template-columns: 1fr; gap: 0; }
+
+  .footer__top { flex-direction: column; align-items: flex-start; gap: 24px; }
+  .footer__bottom { flex-direction: column; align-items: flex-start; }
+  .footer__wordmark { margin: 46px 0 24px; }
+  .footer__legal { flex-direction: column; gap: 6px; }
+
+  .case-study, .article { padding-top: 100px; }
+  .case-study__split, .article__related > div { grid-template-columns: 1fr; }
+  .case-study__header h1 { font-size: clamp(2.8rem, 12vw, 4rem); }
+  .article__tags button { margin-left: 0; width: 100%; }
+
+  .terminal-window { left: 16px; bottom: 16px; width: calc(100vw - 32px); height: min(420px, calc(100vh - 100px)); }
+  .assistant__launcher { right: 16px; bottom: 16px; }
+  .assistant { right: 16px; bottom: 78px; }
+  .toaster { right: 16px; bottom: 16px; }
+  .back-to-top { left: 16px; bottom: 78px; }
+}
+
+@media (max-width: 480px) {
+  .hero__status { font-size: 9px; }
+  .hero__status-divider { display: none; }
+  .hero__socials { flex-wrap: wrap; }
+  .hero__socials-label { width: 100%; margin-bottom: 2px; }
+  .hero-card--floating { display: none; }
+  .hero-card--main { width: 100%; }
+  .skills__cards { grid-template-columns: 1fr; }
+  .skills__panel-head h3 { font-size: 1.08rem; }
+  .skills__count { font-size: 2rem; }
+  .about__quote blockquote { font-size: 1.05rem; }
+  .language-list { grid-template-columns: 1fr; }
+  .github__contrib-empty { flex-wrap: wrap; }
+  .github__contrib-empty a { margin-left: 0; }
+  .code-block__pre { font-size: 0.72rem; }
+  .code-block__line-number { width: 34px; padding-right: 9px; }
+  .palette__foot { gap: 10px; }
+  .assistant__launcher-label { display: none; }
+  .assistant__launcher { padding: 14px; }
+  .notfound__number { margin-top: 0; }
+}
+
+@media (hover: none) {
+  .project-card__view { opacity: 1; transform: none; }
+}

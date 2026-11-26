@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#101114"/>
+  <g opacity="0.08" stroke="#F5F5F5" stroke-width="1">
+    <path d="M0 90h1200M0 180h1200M0 270h1200M0 360h1200M0 450h1200M0 540h1200"/>
+    <path d="M100 0v630M200 0v630M300 0v630M400 0v630M500 0v630M600 0v630M700 0v630M800 0v630M900 0v630M1000 0v630M1100 0v630"/>
+  </g>
+  <circle cx="1030" cy="90" r="220" fill="#C5F467" opacity="0.08"/>
+  <text x="80" y="104" fill="#C5F467" font-family="monospace" font-size="18" letter-spacing="4">FULL-STACK SOFTWARE ENGINEER · RWANDA</text>
+  <text x="76" y="300" fill="#F5F5F5" font-family="Arial,Helvetica,sans-serif" font-size="112" font-weight="700" letter-spacing="-6">IRUMVA HIRWA</text>
+  <text x="76" y="410" fill="#C5F467" font-family="Arial,Helvetica,sans-serif" font-size="112" font-weight="700" letter-spacing="-6">MOSES.</text>
+  <text x="80" y="500" fill="#858B98" font-family="Arial,Helvetica,sans-serif" font-size="30">Products in production. Systems built end to end.</text>
+  <rect x="80" y="552" width="180" height="4" fill="#C5F467"/>
+</svg>
